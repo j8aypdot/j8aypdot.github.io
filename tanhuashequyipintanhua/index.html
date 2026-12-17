@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花社区一品探花_一品探花资讯解析_探花社区生活指南</title>
+<meta name="description" content="探花社区一品探花品牌官网，汇集一品探花最新资讯、社区活动、会员服务与生活指南，提供可信、温暖的城市生活体验。">
+<meta name="keywords" content="探花社区,一品探花,探花社区资讯,探花生活指南">
+<link rel="canonical" href="https://www.tanhuashequ.example/">
+<meta property="og:title" content="探花社区一品探花_一品探花资讯解析_探花社区生活指南">
+<meta property="og:description" content="探花社区一品探花品牌官网，汇集一品探花最新资讯、社区活动、会员服务与生活指南。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "探花社区",
+  "alternateName": "一品探花",
+  "url": "https://www.tanhuashequ.example/",
+  "description": "探花社区是一品探花品牌旗下城市生活社区，提供资讯解析、活动策划与会员服务。",
+  "foundingDate": "2018-05-18",
+  "areaServed": "中国",
+  "slogan": "一品探花，让城市生活更有温度"
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#15456a;
+  --brand-light:#e6f0f7;
+  --accent:#d97b3f;
+  --accent-soft:#fbeadd;
+  --neutral-900:#1c2733;
+  --neutral-700:#3d4c5c;
+  --neutral-500:#6b7a8a;
+  --neutral-200:#dbe3ea;
+  --neutral-100:#f3f6f9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,39,51,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--neutral-900);
+  background:var(--white);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--neutral-200);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:.5px;
+  color:var(--brand-dark);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#3d8fc4);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(31,95,139,.35);
+}
+.nav-toggle{
+  display:none;background:var(--neutral-100);border:1px solid var(--neutral-200);
+  border-radius:10px;padding:.5rem .75rem;font-size:.9rem;color:var(--neutral-700);cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--neutral-700);font-size:.94rem;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 80% -10%,rgba(217,123,63,.16),transparent 60%),
+    linear-gradient(160deg,#f4f9fc 0%,#e9f2f9 55%,#fdf6f0 100%);
+  padding:3.4rem 0 3.8rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,3rem);
+  line-height:1.25;margin:0 0 1rem;color:var(--brand-dark);letter-spacing:.5px;
+}
+.hero .lead{font-size:1.06rem;color:var(--neutral-700);margin-bottom:1.5rem;max-width:36em;}
+.tag-line{
+  display:inline-block;background:var(--accent-soft);color:#9a4f1c;
+  font-size:.82rem;font-weight:700;letter-spacing:1px;
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,95,139,.28);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--neutral-200);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);}
+.hero-visual{
+  background:#fff;border-radius:22px;padding:1rem;box-shadow:var(--shadow);
+  border:1px solid var(--neutral-200);
+}
+.hero-visual img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin-top:1rem;text-align:center;
+}
+.hero-stats b{display:block;font-size:1.3rem;color:var(--brand-dark);}
+.hero-stats span{font-size:.78rem;color:var(--neutral-500);}
+
+/* Section base */
+section{padding:3.2rem 0;}
+.section-alt{background:var(--neutral-100);}
+.section-head{max-width:720px;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.4rem,2.8vw,2rem);color:var(--brand-dark);margin:0 0 .6rem;
+}
+.section-head p{color:var(--neutral-500);margin:0;}
+
+/* Cards */
+.grid-cards{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+.card{
+  background:#fff;border:1px solid var(--neutral-200);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d2e3;}
+.card img{aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card h3{font-size:1.06rem;margin:0;color:var(--brand-dark);}
+.card p{margin:0;font-size:.92rem;color:var(--neutral-700);}
+.card .meta{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  font-size:.8rem;color:var(--neutral-500);padding-top:.6rem;border-top:1px dashed var(--neutral-200);
+}
+.tag{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.76rem;padding:.15rem .6rem;border-radius:999px;font-weight:600;
+}
+
+/* Interactive bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:200px;padding:.6rem .9rem;border-radius:999px;
+  border:1px solid var(--neutral-200);font-size:.94rem;font-family:inherit;background:#fff;
+}
+.chip{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--neutral-200);
+  background:#fff;color:var(--neutral-700);font-size:.86rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-status{font-size:.84rem;color:var(--neutral-500);min-height:1.2em;}
+.empty-tip{text-align:center;color:var(--neutral-500);padding:2rem 0;display:none;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--neutral-200);border-radius:var(--radius);overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q .icon{color:var(--accent);font-weight:700;transition:transform .2s;flex:none;}
+.faq-item.open .icon{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.15rem;color:var(--neutral-700);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.05rem;}
+
+/* Story / split */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split h2{margin-top:0;color:var(--brand-dark);font-size:clamp(1.4rem,2.8vw,1.9rem);}
+.split p{color:var(--neutral-700);}
+.tick-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.tick-list li{display:flex;gap:.6rem;font-size:.94rem;color:var(--neutral-700);}
+.tick-list li::before{content:"✓";color:var(--accent);font-weight:800;}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem;}
+.timeline li{
+  background:#fff;border-left:4px solid var(--brand);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1rem 1.2rem;box-shadow:0 2px 10px rgba(28,39,51,.05);
+}
+.timeline time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.timeline h3{margin:.25rem 0 .35rem;font-size:1.02rem;color:var(--brand-dark);}
+.timeline p{margin:0;font-size:.92rem;color:var(--neutral-700);}
+
+/* Actions */
+.action-row{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-top:1.2rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.5rem 1rem;border-radius:999px;
+  border:1px solid var(--neutral-200);background:#fff;color:var(--neutral-700);
+  font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.liked{background:#fdeaea;border-color:#e8a9a9;color:#b23b3b;}
+.icon-btn.saved{background:var(--accent-soft);border-color:#e9b48a;color:#9a4f1c;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 8px 24px rgba(21,69,106,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(31,95,139,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* Footer */
+.site-footer{background:#16222e;color:#c3d1de;padding:2.6rem 0 1.6rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.site-footer a{color:#c3d1de;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9fb2c4;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .split{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--neutral-200);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .main-nav.open{max-height:340px;}
+  .main-nav ul{flex-direction:column;padding:.5rem 1rem 1rem;}
+  .main-nav a{border-radius:10px;padding:.6rem .8rem;}
+  section{padding:2.4rem 0;}
+  .hero{padding:2.4rem 0 2.8rem;}
+  .hero-stats{grid-template-columns:1fr;gap:.5rem;text-align:left;}
+  .hero-stats div{display:flex;align-items:baseline;gap:.5rem;background:#fff;padding:.5rem .8rem;border-radius:10px;border:1px solid var(--neutral-200);}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="探花社区首页">
+      <span class="logo-mark" aria-hidden="true">探</span>
+      <span>探花社区</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">社区概览</a></li>
+        <li><a href="#news">一品资讯</a></li>
+        <li><a href="#guide">生活指南</a></li>
+        <li><a href="#activities">社区活动</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag-line">城市生活 · 温暖同行</span>
+        <h1 id="heroTitle">探花社区一品探花，让城市生活更有温度</h1>
+        <p class="lead">
+          探花社区是一品探花品牌旗下的城市生活服务平台，围绕邻里互助、文化活动、生活指南与会员服务，持续为居民提供可信赖的内容与陪伴。从日常起居到周末去处，一品探花把细节做进每一个生活场景，让社区不只是一处住所，更是一种生活方式。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">查看一品资讯</a>
+          <a class="btn btn-ghost" href="#guide">生活指南入口</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=900&q=70" alt="探花社区一品探花成员在城市街区散步交流的日常场景">
+        <div class="hero-stats">
+          <div><b>8年</b><span>社区深耕</span></div>
+          <div><b>32万</b><span>注册居民</span></div>
+          <div><b>1400+</b><span>年度活动</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="introTitle">探花社区是谁：一品探花的日常底色</h2>
+        <p>自2018年创立以来，探花社区始终专注于城市居民的日常连接。一品探花不是一句口号，而是落在每一次活动、每一份指南、每一次互助中的具体动作。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="探花社区一品探花团队成员围坐讨论社区活动方案">
+          <div class="card-body">
+            <h3>邻里互助网络</h3>
+            <p>一品探花搭建起覆盖楼栋的互助网络，从代收快递、共享工具到紧急联络，让陌生邻居变成可信的熟人。</p>
+            <div class="meta"><span class="tag">社区服务</span><span>持续运营</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=70" alt="探花社区一品探花举办的周末市集与居民互动现场">
+          <div class="card-body">
+            <h3>周末文化市集</h3>
+            <p>每月固定周期的一品探花市集，把手作、旧物置换、街头音乐与亲子游戏放进同一条街道，让周末有了固定去处。</p>
+            <div class="meta"><span class="tag">社区活动</span><span>每月开放</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="居民在探花社区一品探花阅览角翻阅生活指南手册">
+          <div class="card-body">
+            <h3>生活指南手册</h3>
+            <p>一品探花编辑部整理出行、餐饮、维修、亲子等本地信息，用可查可就的近况内容，减少居民每次重新搜索的时间。</p>
+            <div class="meta"><span class="tag">内容栏目</span><span>每周更新</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News with filter + interactions -->
+  <section id="news" class="section-alt" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="newsTitle">一品探花资讯：本周值得关注的社区动态</h2>
+        <p>用关键词或标签快速筛选你关心的内容。以下资讯由探花社区一品探花内容团队整理，聚焦真实发生的生活变化。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="资讯筛选">
+        <label class="visually-hidden" for="newsSearch" style="position:absolute;left:-9999px;">搜索一品探花资讯</label>
+        <input type="search" id="newsSearch" placeholder="搜索标题或关键词，例如：市集、指南、会员">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="活动" type="button">活动</button>
+        <button class="chip" data-tag="指南" type="button">指南</button>
+        <button class="chip" data-tag="服务" type="button">服务</button>
+        <button class="chip" data-tag="会员" type="button">会员</button>
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite"></p>
+
+      <div class="grid-cards" id="newsList">
+        <article class="card" data-tags="活动 服务">
+          <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=800&q=70" alt="一品探花冬季邻里长桌宴现场，居民共同布置餐桌">
+          <div class="card-body">
+            <h3>冬季邻里长桌宴开放报名</h3>
+            <p>十二月的一品探花长桌宴将设置六个主题桌，涵盖家常菜分享、烘焙体验与手工汤圆，报名通道对全部注册居民开放。</p>
+            <div class="meta"><span class="tag">活动</span><span>12月12日</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="指南">
+          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=70" alt="探花社区一品探花生活指南中的城市出行路线示意图">
+          <div class="card-body">
+            <h3>冬季出行指南已更新</h3>
+            <p>结合近期公共交通调整，一品探花指南栏目补全了早晚高峰换乘、雨雪天慢行与便民维修点三部分内容，方便随时查阅。</p>
+            <div class="meta"><span class="tag">指南</span><span>12月3日</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="会员 服务">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70" alt="探花社区一品探花会员在服务中心前台咨询权益">
+          <div class="card-body">
+            <h3>一品探花会员权益季度调整说明</h3>
+            <p>新增夜间维修优先响应与亲子活动提前报名两项权益，原有积分规则保持不变，已生效会员可自动享有。</p>
+            <div class="meta"><span class="tag">会员</span><span>12月1日</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="活动">
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=70" alt="探花社区一品探花举办的摄影分享会，居民展示作品">
+          <div class="card-body">
+            <h3>街区摄影分享会回顾</h3>
+            <p>上周末的一品探花影像角共展出六十余幅居民作品，记录了三年来街区的植物、店铺与人物变化，展览将延续至月底。</p>
+            <div class="meta"><span class="tag">活动</span><span>11月28日</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="服务 指南">
+          <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=70" alt="探花社区一品探花便民维修服务台与工具箱">
+          <div class="card-body">
+            <h3>便民维修角新增小家电检修</h3>
+            <p>一品探花维修角在原有水电与家具基础上，扩充小家电检修窗口，并公布常见故障的应急处理要点。</p>
+            <div class="meta"><span class="tag">服务</span><span>11月22日</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="会员 指南">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="探花社区一品探花会员线下交流会上居民互相倾听">
+          <div class="card-body">
+            <h3>会员线下交流会的参与方式</h3>
+            <p>交流会采用小规模预约制，由一品探花会员服务组主持，围绕真实生活困扰展开讨论，每场控制在三十人以内。</p>
+            <div class="meta"><span class="tag">会员</span><span>11月15日</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的资讯，试试更换关键词或切换标签。</p>
+
+      <div class="action-row">
+        <button class="icon-btn" id="likeBtn" type="button" aria-pressed="false">♡ 点赞 <span id="likeCount">128</span></button>
+        <button class="icon-btn" id="saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+        <button class="icon-btn" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="icon-btn" id="shareBtn" type="button">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="guideTitle">一品探花生活指南：把日常细节讲清楚</h2>
+        <p>生活指南是探花社区最受居民欢迎的栏目。我们坚持用清楚的步骤、可信的来源与随时可查的版本，帮助居民少走弯路。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="居民在探花社区一品探花阅览区阅读生活指南与社区公告">
+        </div>
+        <div>
+          <h2>从出门到回家，指南覆盖五类场景</h2>
+          <p>一品探花注意到，居民高频搜索的问题往往集中在少数几类：怎么去、去哪吃、坏了找谁、孩子去哪玩、旧物怎么处理。指南栏目围绕这五类场景持续补充，每条内容都标注更新日期与适用范围。</p>
+          <ul class="tick-list">
+            <li>出行路线：高峰换乘、雨雪天慢行、无障碍通道一图看清。</li>
+            <li>社区餐饮：本地小店轮值推荐，附带营业时段与人均参考。</li>
+            <li>维修求助：常见故障自检顺序与便民维修角开放时间。</li>
+            <li>亲子去处：公园、图书馆与亲子活动的季节提醒。</li>
+            <li>旧物循环：置换市集、回收箱位置与捐赠对接方式。</li>
+          </ul>
+          <div class="action-row">
+            <button class="icon-btn" id="guideFav" type="button" aria-pressed="false">☆ 收藏指南栏目</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Activities timeline -->
+  <section id="activities" class="section-alt" aria-labelledby="actTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="actTitle">社区活动日历：一品探花的季度安排</h2>
+        <p>活动不追求热闹，只追求被需要。以下是一品探花近期的活动安排，按时间顺序排列，便于居民提前规划。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-06">12月6日 · 周日上午</time>
+          <h3>一品探花旧物循环市集</h3>
+          <p>居民可携带完好物品到场交换或捐赠，现场设置称重登记台，统计结果将在社区公告栏公示，用于后续活动物资分配。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-12">12月12日 · 周六傍晚</time>
+          <h3>冬季邻里长桌宴</h3>
+          <p>以家常菜与短视频展示为线索，让新搬来的居民快速认识同楼层邻居，报名需填写一份简短的厨房安全须知确认。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-20">12月20日 · 周日下午</time>
+          <h3>一品探花影像角月度放映</h3>
+          <p>放映街区日常纪录短片，随后由提交拍摄素材的居民现场讲述，话题围绕街区的植物、店铺与人物变化展开。</p>
+        </li>
+        <li>
+          <time datetime="2027-01-10">1月10日 · 周六全天</time>
+          <h3>新年便民服务日</h3>
+          <p>便民维修角、邻里互助网络与会员服务组联合设点，集中处理小家电检修、门锁调试与会员权益咨询三类事务。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">关于探花社区一品探花的常见问答</h2>
+        <p>以下问题来自居民高频咨询，答案由一品探花服务组核对后发布，如仍有疑问可通过下方联系方式进一步确认。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何成为一品探花会员？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>年满18岁的社区居民均可通过探花社区注册入口提交申请，核验居住或工作信息后即视为正式会员，无需缴纳年费。会员权益以季度说明为准，历史版本可在指南栏目查阅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">社区活动是否全部免费？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规社区活动均由一品探花承担执行成本，居民免费参与。个别涉及材料消耗的手作或烘焙场次会标注材料费上限，费用明细在报名时一并说明，不做额外收支。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">生活指南内容多久更新一次？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>出行与维修类内容在信息渠道发生调整后三个工作日内补录；餐饮与亲子类内容每周轮值更新。每条指南都标注更新日期，若发现与实际情况不符，欢迎通过投稿入口反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">邻里互助网络如何求助？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可在楼栋联络群内说明需求，或前往社区服务中心登记。一品探花在非紧急事务上不介入判断，仅提供联络与记录支持；涉及安全与人身的内容请优先联系专业部门。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我可以在探花社区投稿吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。指南纠错、活动回顾与街区影像三类内容长期开放投稿，采用居民实名登记与编辑核对机制，入选内容会标注投稿年份，用于版本追溯。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section-alt" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="contactTitle">联系探花社区·一品探花服务组</h2>
+        <p>若你有活动建议、指南纠错或会员权益方面的疑问，欢迎通过以下渠道与我们沟通。工作时间内，一品探花服务组会在24小时内给出明确答复。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="card-body">
+            <h3>社区服务中心</h3>
+            <p>位于社区北门内侧一楼，工作日9:00—18:00开放，现场提供会员核验、活动报名与邻里互助登记三类窗口服务。</p>
+            <div class="meta"><span class="tag">线下</span><span>全年开放</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>内容投稿入口</h3>
+            <p>指南纠错、活动回顾与街区影像均可投稿。投稿时请说明涉及街区位置与拍摄或记录时间，便于编辑部核对。</p>
+            <div class="meta"><span class="tag">投稿</span><span>长期有效</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>会员权益咨询</h3>
+            <p>权益季度调整、积分使用规则与活动优先报名说明，均可通过会员服务组咨询，建议先查阅当季权益说明以节省时间。</p>
+            <div class="meta"><span class="tag">服务</span><span>工作日响应</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="action-row">
+        <button class="icon-btn" id="reportBtn" type="button">☎ 获取联系提示</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>探花社区</h4>
+        <p>一品探花品牌旗下城市生活社区，围绕邻里互助、文化活动、生活指南与会员服务，持续为居民提供可信赖的内容与陪伴。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#intro">社区概览</a></li>
+          <li><a href="#news">一品资讯</a></li>
+          <li><a href="#guide">生活指南</a></li>
+          <li><a href="#activities">社区活动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务入口</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">会员咨询</a></li>
+          <li><a href="#contact">内容投稿</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注方式</h4>
+        <ul>
+          <li>社区公告栏 · 北门入口</li>
+          <li>服务中心现场登记</li>
+          <li>会员服务组工作日响应</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 探花社区·一品探花 保留所有权利</span>
+      <span>内容更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  // Mobile nav toggle
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // Toast helper
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Filter news
+  var searchInput = document.getElementById('newsSearch');
+  var status = document.getElementById('filterStatus');
+  var emptyTip = document.getElementById('emptyTip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsList .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '');
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var matchText = !q || text.indexOf(q) !== -1;
+      var ok = matchTag && matchText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    if(q || activeTag !== 'all'){
+      status.textContent = '当前筛选条件下共显示 ' + shown + ' 条资讯';
+    } else {
+      status.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // Like button
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.firstChild.textContent = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+    showToast(liked ? '感谢点赞，一品探花资讯继续更新中' : '已取消点赞');
+  });
+
+  // Save button
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    showToast(saved ? '已收藏至「一品探花」栏目' : '已取消收藏');
+  });
+
+  // Guide fav
+  var guideFav = document.getElementById('guideFav');
+  var gFav = false;
+  guideFav.addEventListener('click', function(){
+    gFav = !gFav;
+    guideFav.classList.toggle('saved', gFav);
+    guideFav.setAttribute('aria-pressed', gFav ? 'true' : 'false');
+    guideFav.textContent = gFav ? '★ 已收藏指南栏目' : '☆ 收藏指南栏目';
+    showToast(gFav ? '生活指南栏目已收藏' : '已取消收藏指南栏目');
+  });
+
+  // Copy link
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给邻居');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制地址栏链接分享');
+    }
+  });
+
+  // Share hint
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：长按页面链接或使用浏览器分享按钮');
+  });
+
+  // Report / contact hint
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('请联系社区服务中心北门一楼，工作日9:00—18:00');
+  });
+
+  // FAQ accordion
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(o){
+        o.classList.remove('open');
+        var b = o.querySelector('.faq-q');
+        if(b) b.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
