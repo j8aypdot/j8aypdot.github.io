@@ -1,0 +1,1095 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91cn域名_91cn域名怎么注册_91cn域名解析与备案指南</title>
+<meta name="description" content="91cn域名注册与解析专题：介绍91cn域名的含义、注册流程、DNS解析设置、备案要求与到期管理，帮助个人与企业快速上线中文站点。">
+<meta name="keywords" content="91cn域名,91cn域名注册,域名解析,域名备案,CN域名">
+<link rel="canonical" href="https://example.com/91cn-domain">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="91cn域名_91cn域名怎么注册_91cn域名解析与备案指南">
+<meta property="og:description" content="91cn域名注册与解析专题：含义、注册流程、DNS解析、备案要求与到期管理。">
+<meta property="og:url" content="https://example.com/91cn-domain">
+<style>
+:root{
+  --brand:#1d5cff;
+  --brand-dark:#1240b8;
+  --brand-soft:#e8efff;
+  --accent:#0fb4a0;
+  --accent-soft:#e2f7f4;
+  --ink:#16203a;
+  --ink-2:#3c4866;
+  --muted:#6b7794;
+  --line:#dde3f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,32,58,.08);
+  --shadow-lg:0 14px 40px rgba(22,32,58,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.2px}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1.8vw,1.28rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#2b7bff);
+  color:#eaf1ff;
+  font-size:.85rem;
+  padding:.5rem 0;
+}
+.topbar-inner{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center}
+.container{width:min(1160px,92vw);margin-inline:auto}
+
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.28rem;font-weight:800;color:var(--ink);letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{
+  width:12px;height:12px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#8fb4ff,var(--brand));
+  box-shadow:0 0 0 4px var(--brand-soft);
+  flex:none;
+}
+.logo em{font-style:normal;color:var(--brand)}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.5rem .78rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+nav.main a.active{color:var(--brand-dark);background:var(--brand-soft)}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;background:#f1f4fb;border:1px solid var(--line);border-radius:10px;padding:.28rem .5rem}
+.search-box input{
+  border:0;background:transparent;font-size:.9rem;width:9.5rem;color:var(--ink);
+  font-family:inherit;outline:none;padding:.25rem .3rem;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:8px;
+  padding:.35rem .6rem;font-size:.82rem;cursor:pointer;font-weight:600;font-family:inherit;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .65rem;cursor:pointer;font-size:1.05rem;color:var(--ink);
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 82% -10%,rgba(15,180,160,.18),transparent 60%),
+    radial-gradient(760px 380px at 8% 0%,rgba(29,92,255,.20),transparent 62%),
+    linear-gradient(180deg,#ffffff,#f2f6ff);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 2.8rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#0a7c6f;
+  font-size:.8rem;font-weight:700;padding:.3rem .75rem;border-radius:99px;margin-bottom:1rem;
+}
+.hero h1{margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{color:var(--ink-2);font-size:1.04rem;max-width:46rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;border-radius:11px;padding:.72rem 1.3rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(29,92,255,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(29,92,255,.34)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c9d8ff}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.9rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand-dark);letter-spacing:.3px}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  box-shadow:var(--shadow-lg);
+}
+.hero-card img{aspect-ratio:16/10;object-fit:cover}
+.hero-card-body{padding:1rem 1.15rem 1.2rem}
+.hero-card-body h3{font-size:1rem;margin-bottom:.35rem}
+.hero-card-body p{font-size:.87rem;color:var(--muted);margin:0}
+
+/* 通用 section */
+section.block{padding:3.2rem 0}
+.section-head{max-width:52rem;margin-bottom:1.9rem}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.6px;
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c7d6ff}
+.card .icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.15rem;font-weight:800;margin-bottom:.85rem;
+}
+.card h3{font-size:1.04rem;margin-bottom:.45rem}
+.card p{font-size:.92rem;color:var(--ink-2);margin:0}
+.card .meta{margin-top:auto;padding-top:.85rem;font-size:.8rem;color:var(--muted)}
+
+/* 步骤 */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.1rem 1.15rem;box-shadow:var(--shadow);
+}
+.step h3{font-size:.98rem;margin-bottom:.35rem}
+.step h3::before{
+  counter-increment:step;content:"0" counter(step) "  ";
+  color:var(--brand);font-weight:800;
+}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* 标签筛选 */
+.filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:99px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.tag-btn:hover{border-color:#b9cafd;color:var(--brand-dark);background:#f3f7ff}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tag-btn.active:hover{background:var(--brand-dark);color:#fff}
+.filter-empty{
+  display:none;background:#fff;border:1px dashed var(--line);border-radius:12px;
+  padding:1.4rem;text-align:center;color:var(--muted);font-size:.92rem;
+}
+.filter-empty.show{display:block}
+
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.article-card h3{font-size:1.05rem;margin-bottom:.4rem}
+.article-card p{font-size:.92rem;color:var(--ink-2);margin:0 0 .8rem}
+.badge{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:#0a7c6f;
+  background:var(--accent-soft);padding:.2rem .6rem;border-radius:99px;margin-bottom:.6rem;
+}
+.card-actions{
+  display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.8rem;
+  border-top:1px solid var(--line);flex-wrap:wrap;
+}
+.chip-btn{
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  border-radius:9px;padding:.34rem .7rem;font-size:.82rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.chip-btn:hover{border-color:#b9cafd;color:var(--brand-dark);background:#f3f7ff}
+.chip-btn.liked{background:#fff0f2;border-color:#ffc2cc;color:#d4234a}
+.chip-btn.saved{background:#fff8e6;border-color:#ffe0a3;color:#a86a00}
+
+/* 表格 */
+.table-wrap{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:auto;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:620px}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.92rem;border-bottom:1px solid var(--line)}
+th{background:#f3f7ff;color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f9fbff}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--accent));
+}
+.timeline li{position:relative;padding:0 0 1.4rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:1px;top:.45rem;width:18px;height:18px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 3px var(--brand-soft);
+}
+.timeline h3{font-size:1rem;margin-bottom:.25rem}
+.timeline p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:background .2s;
+}
+.faq-q:hover{background:#f6f9ff}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;font-weight:800;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.15rem 1.1rem;margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* 引用 / 提示条 */
+.notice{
+  background:linear-gradient(120deg,var(--brand-soft),var(--accent-soft));
+  border:1px solid #cfe0ff;border-radius:var(--radius);padding:1.3rem 1.4rem;
+  display:flex;gap:1rem;align-items:flex-start;flex-wrap:wrap;
+}
+.notice .notice-icon{font-size:1.5rem;line-height:1}
+.notice div{flex:1;min-width:220px}
+.notice h3{font-size:1rem;margin-bottom:.3rem}
+.notice p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* 页脚 */
+footer.site{
+  background:linear-gradient(160deg,#101b3a,#16265a 70%,#123a66);
+  color:#c8d5f2;padding:2.8rem 0 1.4rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer.site a{color:#c8d5f2;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-brand p{font-size:.9rem;color:#9fb2d8;margin-top:.6rem;max-width:24rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.9rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#93a6cc;
+}
+.footer-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem}
+.footer-actions button{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  color:#dfe8fb;border-radius:9px;padding:.42rem .8rem;font-size:.82rem;cursor:pointer;
+  font-family:inherit;transition:background .2s;
+}
+.footer-actions button:hover{background:rgba(255,255,255,.18)}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;font-weight:800;
+  box-shadow:0 8px 22px rgba(29,92,255,.4);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:all .28s;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toTop:hover{background:var(--brand-dark)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#101b3a;color:#eaf1ff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;z-index:90;opacity:0;pointer-events:none;transition:all .3s;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,27,58,.55);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+  backdrop-filter:blur(3px);
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:16px;width:min(520px,100%);padding:1.5rem 1.5rem 1.3rem;
+  box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto;
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.5rem}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal label{display:block;font-size:.85rem;font-weight:700;margin:.7rem 0 .3rem;color:var(--ink)}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;
+  font-family:inherit;font-size:.93rem;color:var(--ink);background:#fbfcff;
+}
+.modal textarea{min-height:90px;resize:vertical}
+.modal-foot{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem}
+.btn-sm{padding:.55rem 1.05rem;font-size:.9rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .nav-toggle{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-lg);display:none;padding:.6rem 4vw 1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.7rem .8rem}
+  .search-box input{width:6.5rem}
+}
+@media (max-width:600px){
+  body{font-size:15.5px}
+  .hero{padding:2.3rem 0 2rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .topbar-inner{font-size:.8rem}
+  .nav-tools .search-box{display:none}
+  section.block{padding:2.4rem 0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/91cn-domain#website",
+      "name":"91cn域名",
+      "url":"https://example.com/91cn-domain",
+      "description":"91cn域名注册、解析与备案指南，帮助个人与企业快速上线中文站点。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#org",
+      "name":"91cn域名服务",
+      "url":"https://example.com/",
+      "logo":"https://picsum.photos/seed/91cnlogo/120/120"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://example.com/91cn-domain#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"91cn域名需要ICP备案吗？","acceptedAnswer":{"@type":"Answer","text":"如果服务器位于中国大陆，使用cn后缀域名对外提供网站服务，需要完成ICP备案；纯解析或非大陆服务器场景则按实际情况判断。"}},
+        {"@type":"Question","name":"91cn域名到期后多久删除？","acceptedAnswer":{"@type":"Answer","text":"域名到期后通常进入30天左右的续费宽限期，随后是赎回期，最终才删除并可重新注册。"}},
+        {"@type":"Question","name":"91cn域名可以个人注册吗？","acceptedAnswer":{"@type":"Answer","text":"cn域名面向个人与企业开放注册，需如实填写所有者信息并完成实名认证。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span>91cn域名专题 · 注册 / 解析 / 备案 / 续费 一站式参考</span>
+    <span>更新日期：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="91cn域名 首页"><span class="dot" aria-hidden="true"></span>91cn<em>域名</em></a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="展开导航">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="nav-link">域名概述</a></li>
+        <li><a href="#steps" class="nav-link">注册流程</a></li>
+        <li><a href="#resolve" class="nav-link">解析配置</a></li>
+        <li><a href="#guide" class="nav-link">实用指南</a></li>
+        <li><a href="#table" class="nav-link">对比参考</a></li>
+        <li><a href="#news" class="nav-link">动态资讯</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <label class="sr-only" for="siteSearch" style="position:absolute;left:-9999px">搜索指南</label>
+        <input type="search" id="siteSearch" placeholder="搜索指南关键词" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="intro">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">域名注册 · 解析 · 品牌化</span>
+        <h1>用<em>91cn域名</em>搭建属于你的中文品牌站点</h1>
+        <p class="hero-lead">91cn域名以“91”数字记忆点与“cn”中文互联网标识组合而成，读起来顺口、写起来简短，适合个人博客、行业资讯、企业展示与本地生活服务等场景。本页围绕91cn域名的注册准备、命名逻辑、DNS解析、备案与到期管理，整理成一份可直接照着操作的实用手册。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#steps">查看注册流程</a>
+          <a class="btn btn-ghost" href="#guide">阅读实用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>6 步</strong><span>完成91cn域名注册上线</span></div>
+          <div class="stat"><strong>4 类</strong><span>常见解析记录类型</span></div>
+          <div class="stat"><strong>30 天</strong><span>到期续费宽限期参考</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://picsum.photos/seed/91cndomain/900/560" width="900" height="560" loading="lazy" alt="91cn域名品牌站点在桌面端与移动端的展示示意">
+        <div class="hero-card-body">
+          <h3>91cn域名适合谁</h3>
+          <p>面向希望用短域名建立中文品牌识别的个人站长、本地商家与中小企业团队。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="why">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Why 91cn</span>
+        <h2>为什么91cn域名值得纳入品牌计划</h2>
+        <p>域名既是访问入口，也是品牌资产的一部分。一个好记的91cn域名，能在传播、信任与后期扩展三个方面同时发挥作用。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">记</div>
+          <h3>记忆成本低</h3>
+          <p>“91”是中文语境里高识别度的数字组合，“cn”指向中文互联网。两者相连，用户在口口相传时更容易复述准确，也减少听错、打错的概率。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">短</div>
+          <h3>字符短、输入快</h3>
+          <p>91cn域名长度紧凑，在名片、包装、海报与短视频口播中都容易排版。移动端分享链接时，短域名更利于展示全部字符。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">信</div>
+          <h3>本地化信任感</h3>
+          <p>面向中文用户的站点使用带有cn标识的91cn域名，会在第一眼传递面向国内市场的信号，便于用户判断服务对象与访问语言。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">展</div>
+          <h3>便于子站扩展</h3>
+          <p>以91cn域名为根，可继续规划 shop.91cn 系列、api 与静态资源子域，后期拆分业务时不必更换主品牌入口。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">稳</div>
+          <h3>解析体系成熟</h3>
+          <p>围绕91cn域名的DNS解析有成熟的记录类型与托管方案，A记录、CNAME、MX与TXT都能按需配置，支撑站点与邮箱服务。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">护</div>
+          <h3>可做品牌保护</h3>
+          <p>注册后同步锁定域名、开启隐私保护、设置强口令二次验证，可降低误删、被盗与抢注等风险，让91cn域名长期稳定持有。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="steps" style="background:#ffffff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Registration</span>
+        <h2>91cn域名注册六步流程</h2>
+        <p>从构想到上线，91cn域名注册通常可以在当天完成。以下流程按实际操作顺序排列，重点提示容易忽略的实名认证与解析生效环节。</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>确定前缀</h3><p>围绕业务关键词构思三到五个备选前缀，优先选择拼音全拼、行业简称或品牌词，避免过长数字与易混淆字母。</p></div>
+        <div class="step"><h3>查询可用性</h3><p>在注册商查询页面检索91cn域名组合，确认是否可注册、是否存在溢价，并同步查看同名后缀的占用情况。</p></div>
+        <div class="step"><h3>填写所有者信息</h3><p>如实填写个人或企业资料，姓名、证件与联系方式需与后续实名材料一致，以免审核失败导致域名被暂停解析。</p></div>
+        <div class="step"><h3>完成实名认证</h3><p>提交证件照片或扫描件，等待注册局审核。cn域名实名审核通常在数个工作日内完成，通过后状态变为正常。</p></div>
+        <div class="step"><h3>配置DNS解析</h3><p>选择注册商自带解析或第三方DNS服务，添加A记录指向服务器IP，或添加CNAME记录指向托管平台提供的目标域名。</p></div>
+        <div class="step"><h3>部署并要求备案</h3><p>站点上线前后按需办理ICP备案，注意91cn域名备案主体、网站名称与内容保持一致，避免重复提交。</p></div>
+      </div>
+      <div class="notice" style="margin-top:1.8rem">
+        <span class="notice-icon" aria-hidden="true">💡</span>
+        <div>
+          <h3>小提示：先把域名锁定再设解析</h3>
+          <p>注册完成后建议立即开启域名锁定与到期提醒，再配置DNS解析。这样即使邮箱或管理后台出现异常，也不至于在解析调试期间被误操作。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="resolve">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">DNS</span>
+        <h2>91cn域名解析配置要点</h2>
+        <p>91cn域名能否被正常访问，取决于解析记录是否准确、生效是否及时。下面按记录类型与常见问题分别说明。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="icon" aria-hidden="true">A</div>
+          <h3>A 记录：指向服务器地址</h3>
+          <p>将主机记录填写为 @ 可让 91cn 主域名直接指向站点服务器；填写 www 则用于 www 前缀访问。若服务器IP发生变更，务必同步更新A记录，否则会长时间出现访问失败。</p>
+          <div class="meta">建议：主域名与 www 同时配置，并统一跳转</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">C</div>
+          <h3>CNAME 记录：指向托管域名</h3>
+          <p>使用内容分发网络或静态托管平台时，通常由平台提供一个目标域名，此时在91cn域名的解析中添加CNAME记录指向该目标即可。注意同一主机记录下不要同时存在A记录与CNAME记录。</p>
+          <div class="meta">建议：平台迁移时只需改动一条记录</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">M</div>
+          <h3>MX 与 TXT：邮箱与验证</h3>
+          <p>企业邮箱需要在91cn域名下设置MX记录指向邮件服务商，并通过TXT记录完成所有权校验。多个TXT记录相互独立，添加邮箱验证记录时不要覆盖已有的其他校验值。</p>
+          <div class="meta">建议：修改MX前保留旧记录截图</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">T</div>
+          <h3>TTL 与生效时间</h3>
+          <p>TTL控制解析缓存时间。准备切换服务器或迁移平台前，可先临时调低TTL值，让变更更快传播；稳定运行后适当调高，减少查询压力。变更后耐心等待缓存过期。</p>
+          <div class="meta">建议：迁移前24小时调整TTL</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="guide" style="background:#ffffff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Guides</span>
+        <h2>91cn域名实用指南</h2>
+        <p>点击下方标签可按主题筛选内容。每张指南卡片都可以点赞、收藏，也可以复制链接分享给同事或朋友。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="指南标签筛选">
+        <button class="tag-btn active" data-filter="all">全部</button>
+        <button class="tag-btn" data-filter="register">注册选名</button>
+        <button class="tag-btn" data-filter="dns">解析运维</button>
+        <button class="tag-btn" data-filter="beian">备案合规</button>
+        <button class="tag-btn" data-filter="brand">品牌运营</button>
+      </div>
+
+      <div class="filters" style="margin-top:-.7rem">
+        <div class="search-box" style="width:100%;max-width:420px">
+          <label for="guideSearch" style="position:absolute;left:-9999px">搜索指南</label>
+          <input id="guideSearch" type="search" placeholder="例如：备案、TTL、子域名" autocomplete="off" style="width:100%">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="guideGrid">
+        <article class="article-card" data-cat="register" data-keys="注册 选名 前缀 查询 实名">
+          <span class="badge">注册选名</span>
+          <h3>91cn域名前缀怎么选更耐传播</h3>
+          <p>前缀决定了记忆难度。优先使用品牌拼音、行业核心词或简短代号，尽量避免连续数字叠加与双字母易混组合。选定前把候选前缀念给三位同事听写，能减少后期纠正成本。</p>
+          <div class="card-actions">
+            <button class="chip-btn" data-like><span>👍 点赞</span> <b data-count="86">86</b></button>
+            <button class="chip-btn" data-save>☆ 收藏</button>
+            <button class="chip-btn" data-copy>复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="dns" data-keys="解析 TTL A记录 生效 迁移">
+          <span class="badge">解析运维</span>
+          <h3>更换服务器时如何平滑切换解析</h3>
+          <p>迁移前提前调低TTL值，先在新服务器完成站点部署与测试，再切换91cn域名的A记录。切换后观察数小时访问日志，确认旧节点流量归零再下线旧服务器。</p>
+          <div class="card-actions">
+            <button class="chip-btn" data-like><span>👍 点赞</span> <b data-count="64">64</b></button>
+            <button class="chip-btn" data-save>☆ 收藏</button>
+            <button class="chip-btn" data-copy>复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="beian" data-keys="备案 ICP 主体 材料 审核">
+          <span class="badge">备案合规</span>
+          <h3>91cn域名备案前要准备哪些材料</h3>
+          <p>备案通常需要主体证件、负责人身份证明、联系方式与域名证书等资料。网站名称应与后续内容相关，避免使用自相矛盾的行业词，减少审核反复。</p>
+          <div class="card-actions">
+            <button class="chip-btn" data-like><span>👍 点赞</span> <b data-count="51">51</b></button>
+            <button class="chip-btn" data-save>☆ 收藏</button>
+            <button class="chip-btn" data-copy>复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="brand" data-keys="品牌 邮箱 子域名 推广">
+          <span class="badge">品牌运营</span>
+          <h3>用91cn域名统一邮箱与官网入口</h3>
+          <p>把官网、企业邮箱和活动页都收敛到91cn域名体系下，对外呈现统一的品牌识别。邮件签名、名片与宣传物料保持一致域名，有助于提升整体信任感。</p>
+          <div class="card-actions">
+            <button class="chip-btn" data-like><span>👍 点赞</span> <b data-count="43">43</b></button>
+            <button class="chip-btn" data-save>☆ 收藏</button>
+            <button class="chip-btn" data-copy>复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="dns" data-keys="子域名 泛解析 安全 巡检">
+          <span class="badge">解析运维</span>
+          <h3>子域名规划与解析巡检清单</h3>
+          <p>为官网、活动页、接口与静态资源分别规划子域名，避免全部堆在主域名下。每月做一次解析巡检，清理不再使用的记录，降低被闲置子域意外访问的风险。</p>
+          <div class="card-actions">
+            <button class="chip-btn" data-like><span>👍 点赞</span> <b data-count="38">38</b></button>
+            <button class="chip-btn" data-save>☆ 收藏</button>
+            <button class="chip-btn" data-copy>复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="register" data-keys="到期 续费 宽限 赎回 提醒">
+          <span class="badge">注册选名</span>
+          <h3>域名到期与续费提醒设置方法</h3>
+          <p>91cn域名到期后进入宽限期，若错过续费还会进入赎回阶段，成本明显升高。建议提前三十天设置日历提醒，并把域名管理账号的绑定邮箱改为团队常用邮箱。</p>
+          <div class="card-actions">
+            <button class="chip-btn" data-like><span>👍 点赞</span> <b data-count="29">29</b></button>
+            <button class="chip-btn" data-save>☆ 收藏</button>
+            <button class="chip-btn" data-copy>复制链接</button>
+          </div>
+        </article>
+      </div>
+      <div class="filter-empty" id="filterEmpty">没有符合条件的指南，请更换关键词或切换标签。</div>
+    </div>
+  </section>
+
+  <section class="block" id="table">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Compare</span>
+        <h2>91cn域名相关方案落地对比</h2>
+        <p>不同团队规模适合的站点与解析组合并不相同。下表从使用场景、解析配置与关注重点三个维度给出参考。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">91cn域名使用场景与配置对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">使用场景</th>
+              <th scope="col">典型前缀示例</th>
+              <th scope="col">解析配置重点</th>
+              <th scope="col">运维关注点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>个人博客与作品集</td>
+              <td>91cn 主域名 + www</td>
+              <td>A 记录指向个人服务器，或 CNAME 指向托管平台</td>
+              <td>内容更新频率、图片体积与访问速度</td>
+            </tr>
+            <tr>
+              <td>本地生活服务门店</td>
+              <td>shop.91cn 系列活动页</td>
+              <td>主站与活动页分设子域名，活动页按需切换</td>
+              <td>活动期流量波动、链接分享可用性</td>
+            </tr>
+            <tr>
+              <td>中小企业官网</td>
+              <td>www 与主域名统一入口</td>
+              <td>统一跳转、配置 MX 与 SPF 相关 TXT 记录</td>
+              <td>备案主体一致、邮箱送达率</td>
+            </tr>
+            <tr>
+              <td>行业资讯与内容站</td>
+              <td>news.91cn 与静态资源子域</td>
+              <td>CNAME 接入内容分发网络，静态资源单独解析</td>
+              <td>缓存策略、TTL 调整节奏</td>
+            </tr>
+            <tr>
+              <td>多品牌业务集团</td>
+              <td>91cn 根域 + 业务子域矩阵</td>
+              <td>按业务分域治理，接口与资源域分离</td>
+              <td>权限分级、域名锁定与审计记录</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="news" style="background:#ffffff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">News</span>
+        <h2>2026年91cn域名动态与运维日历</h2>
+        <p>围绕91cn域名的注册、解析与合规实践，整理近期值得关注的节奏与事件，便于团队安排巡检与变更窗口。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <h3>12月上旬 · 年度续费盘点</h3>
+          <p>年底集中核对91cn域名名下所有到期时间，清理测试期遗留的子域名记录，并把续费计划同步给财务与负责人。</p>
+        </li>
+        <li>
+          <h3>12月中旬 · 备案信息复核</h3>
+          <p>检查91cn域名关联的网站名称、负责人电话与主体信息是否仍然有效，联系方式变更后及时更新，避免影响访问稳定性。</p>
+        </li>
+        <li>
+          <h3>2026年下半年 · 内容分发网络迁移案例</h3>
+          <p>多家中小站点选择在低峰期完成91cn域名解析切换，通过提前调低TTL与灰度验证，把访问中断时间压缩到分钟级。</p>
+        </li>
+        <li>
+          <h3>2026年第三季度 · 实名与安全升级</h3>
+          <p>注册商强化实名信息一致性校验与登录二次验证，持有91cn域名的团队建议同步整理管理员名单，避免多人共用单一账号。</p>
+        </li>
+        <li>
+          <h3>2026年第二季度 · 子域名治理实践</h3>
+          <p>越来越多团队把活动页与接口从主域名剥离到独立子域名，91cn域名的解析结构因此更清晰，故障影响范围也更容易隔离。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>91cn域名常见问题</h2>
+        <p>以下问题来自站长与企业团队的常见疑问，点击问题可展开答案。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91cn域名需要ICP备案吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>如果网站服务器部署在中国大陆地区，并使用cn后缀域名对外提供网页服务，通常需要完成ICP备案。若仅做域名解析指向境外服务器，或用于非网页服务，则按实际情况与接入商要求判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91cn域名到期后还能找回吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>域名到期后一般会经历续费宽限期与赎回期。宽限期内续费成本较低；进入赎回期后费用明显上升，且流程更长。因此建议在到期前完成续费并开启提醒。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">个人可以注册91cn域名吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>cn域名对个人与企业开放，个人注册时需提供真实身份信息并完成实名认证。若后续用于企业官网，建议以实际运营主体信息注册，便于备案与品牌归属一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">解析修改后多久生效？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>生效时间与TTL设置及运营商缓存有关。通常情况下，修改记录后数分钟到数小时内陆续生效。排查时可使用不同网络的设备进行访问验证，避免只凭单次结果判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91cn域名能否同时用于邮箱与官网？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。官网通过A或CNAME记录解析，邮箱通过MX记录解析，两类记录互不冲突。配置邮箱时注意补充对应的TXT验证记录，并保留已有记录不被覆盖。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact" style="padding-bottom:2rem">
+    <div class="container">
+      <div class="notice">
+        <span class="notice-icon" aria-hidden="true">🔗</span>
+        <div>
+          <h3>分享这份91cn域名指南</h3>
+          <p>把页面链接发给正在筹备站点的同事，或复制到项目文档中作为上线检查清单。页面内的指南卡片也支持单独复制链接。</p>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem">
+            <button class="btn btn-primary btn-sm" id="shareBtn" type="button">复制本页链接</button>
+            <button class="btn btn-ghost btn-sm" id="feedbackBtn" type="button">问题反馈</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>91cn域名</h4>
+        <p>专注91cn域名注册、解析配置、备案流程与到期管理的实用内容站点，帮助个人与企业在中文互联网建立稳定、可信的品牌入口。</p>
+        <div class="footer-actions">
+          <button type="button" data-copy-page>复制页面链接</button>
+          <button type="button" id="footerTop">回到页面顶部</button>
+        </div>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">域名概述</a></li>
+          <li><a href="#steps">注册流程</a></li>
+          <li><a href="#resolve">解析配置</a></li>
+          <li><a href="#guide">实用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#table">方案对比</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#why">选择理由</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词标签</h4>
+        <ul>
+          <li><a href="#steps">91cn域名注册</a></li>
+          <li><a href="#resolve">91cn域名解析</a></li>
+          <li><a href="#beian">域名备案要求</a></li>
+          <li><a href="#guide">域名到期管理</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91cn域名专题 · 内容仅供参考，具体以注册商与接入商规则为准</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">问题反馈</h3>
+    <p>发现91cn域名指南中的错误或希望补充内容，可以在这里告诉我们。</p>
+    <form id="feedbackForm">
+      <label for="fbContact">联系方式（选填）</label>
+      <input id="fbContact" type="text" placeholder="邮箱或手机号">
+      <label for="fbContent">反馈内容</label>
+      <textarea id="fbContent" placeholder="请描述具体问题，例如：解析记录建议、备案步骤等"></textarea>
+      <div class="modal-foot">
+        <button class="btn btn-ghost btn-sm" type="button" id="modalClose">取消</button>
+        <button class="btn btn-primary btn-sm" type="submit">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 860){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* 顶部搜索：过滤指南卡片 */
+  var siteSearch = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var guideSearch = document.getElementById('guideSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#guideGrid .article-card'));
+  var filterEmpty = document.getElementById('filterEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (guideSearch.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var keys = (card.getAttribute('data-keys') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (activeFilter === 'all') || (cat === activeFilter);
+      var kwOk = (!kw) || keys.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    filterEmpty.classList.toggle('show', shown === 0);
+  }
+
+  function doSiteSearch(){
+    var kw = (siteSearch.value || '').trim();
+    if(!kw){ toast('请输入要搜索的关键词'); return; }
+    guideSearch.value = kw;
+    activeFilter = 'all';
+    document.querySelectorAll('.tag-btn').forEach(function(b){
+      b.classList.toggle('active', b.getAttribute('data-filter') === 'all');
+    });
+    applyFilter();
+    var guide = document.getElementById('guide');
+    if(guide) guide.scrollIntoView({behavior:'smooth', block:'start'});
+    var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+    toast(visible > 0 ? ('已为你筛选出 ' + visible + ' 条相关指南') : '暂无匹配结果，可尝试“解析”或“备案”');
+  }
+  searchBtn.addEventListener('click', doSiteSearch);
+  siteSearch.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSiteSearch(); }
+  });
+
+  /* 标签筛选 */
+  document.querySelectorAll('.tag-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.tag-btn').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  guideSearch.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.card-actions').forEach(function(actions){
+    var likeBtn = actions.querySelector('[data-like]');
+    var saveBtn = actions.querySelector('[data-save]');
+    var copyBtn = actions.querySelector('[data-copy]');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var countEl = likeBtn.querySelector('[data-count]');
+        var n = parseInt(countEl.textContent, 10) || 0;
+        var liked = likeBtn.classList.toggle('liked');
+        countEl.textContent = liked ? (n + 1) : Math.max(n - 1, 0);
+        likeBtn.querySelector('span').textContent = liked ? '❤️ 已赞' : '👍 点赞';
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        toast(saved ? '已加入收藏，稍后可在本页继续查看' : '已取消收藏');
+      });
+    }
+    if(copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var card = actions.closest('.article-card');
+        var title = card ? card.querySelector('h3').textContent : '91cn域名指南';
+        var text = title + ' · ' + location.href;
+        copyText(text).then(function(){
+          copyBtn.textContent = '✓ 已复制';
+          toast('指南标题与链接已复制到剪贴板');
+          setTimeout(function(){ copyBtn.textContent = '复制链接'; }, 1800);
+        });
+      });
+    }
+  });
+
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text).catch(function(){ return fallbackCopy(text); });
+    }
+    return Promise.resolve(fallbackCopy(text));
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    return true;
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? (panel.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+    highlightNav();
+  }, {passive:true});
+  function scrollTopSmooth(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+  toTop.addEventListener('click', scrollTopSmooth);
+  document.getElementById('footerTop').addEventListener('click', scrollTopSmooth);
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  function highlightNav(){
+    var pos = window.scrollY + 140;
+    var currentId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) currentId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href') || '';
+      a.classList.toggle('active', href === '#' + currentId);
+    });
+  }
+
+  /* 分享本页链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    copyText(location.href).then(function(){
+      toast('本页链接已复制，可粘贴分享给同事');
+    });
+  });
+  document.querySelectorAll('[data-copy-page]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(location.href).then(function(){ toast('页面链接已复制'); });
+    });
+  });
+
+  /* 反馈弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var fbContent = document.getElementById('fbContent');
+  function openModal(){
+    modalMask.classList.add('open');
+    fbContent.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('open');
+  }
+  document.getElementById('feedbackBtn').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+  document.getElementById('feedbackForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var content = fbContent.value.trim();
+    if(!content){
+      toast('请先填写反馈内容');
+      return;
+    }
+    closeModal();
+    this.reset();
+    toast('反馈已提交，感谢你的建议');
+  });
+
+  highlightNav();
+})();
+</script>
+</body>
+  </html>
